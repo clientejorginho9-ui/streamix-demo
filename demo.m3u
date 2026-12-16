@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 group-title="Demonstração",Big Buck Bunny
+https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4
+#EXTINF:-1 group-title="Demonstração",Sintel
+https://storage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4
+#EXTINF:-1 group-title="Demonstração",Elephants Dream
+https://storage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4
